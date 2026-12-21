@@ -1,0 +1,11 @@
+Variant,Orders,Share (%)
+Order_Placed -> Payment_Approved -> Handed_to_Carrier -> Delivered_to_Customer -> Review_Survey_Sent -> Review_Answered,86235,86.72
+Order_Placed -> Payment_Approved -> Handed_to_Carrier -> Review_Survey_Sent -> Review_Answered -> Delivered_to_Customer,4496,4.52
+Order_Placed -> Payment_Approved -> Handed_to_Carrier -> Review_Survey_Sent -> Delivered_to_Customer -> Review_Answered,3451,3.47
+Order_Placed -> Payment_Approved -> Review_Survey_Sent -> Review_Answered,1601,1.61
+Order_Placed -> Payment_Approved -> Handed_to_Carrier -> Review_Survey_Sent -> Review_Answered,1083,1.09
+Order_Placed -> Handed_to_Carrier -> Payment_Approved -> Delivered_to_Customer -> Review_Survey_Sent -> Review_Answered,1060,1.07
+Order_Placed -> Payment_Approved -> Handed_to_Carrier -> Delivered_to_Customer,639,0.64
+Order_Placed -> Payment_Approved -> Review_Survey_Sent -> Review_Answered -> Handed_to_Carrier -> Delivered_to_Customer,202,0.2
+Handed_to_Carrier -> Order_Placed -> Payment_Approved -> Delivered_to_Customer -> Review_Survey_Sent -> Review_Answered,159,0.16
+Order_Placed -> Payment_Approved -> Handed_to_Carrier,83,0.08
